@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file. See
 [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.0.278](https://github.com/scratchfoundation/scratch-audio/compare/v2.0.277...v2.0.278) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** lock file maintenance ([7a6bda1](https://github.com/scratchfoundation/scratch-audio/commit/7a6bda1eb6df4bae065fdd55063f2db73aae1582))
+
 ## [2.0.277](https://github.com/scratchfoundation/scratch-audio/compare/v2.0.276...v2.0.277) (2026-12-13)
 
 
